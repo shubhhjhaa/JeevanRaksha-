@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 const services = [
   {
     icon: MapPin,
-    image: "https://images.unsplash.com/photo-1534575180408-b7d7c0136ee8?q=80&w=2070&auto=format&fit=crop",
+    image: "/village-rescue.jpg",
     title: "Village Rescue & Relief",
     description: "Reaching the remotest hamlets/bastis to identify and aid the elderly and destitute who have no support system.",
     action: "Report Need",
